@@ -1,0 +1,5 @@
+# Exclude data files so all users start fresh
+*.txt
+
+# Keep exe files (already tracked by git LFS or direct binary)
+!*.exe
